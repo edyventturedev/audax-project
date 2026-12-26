@@ -14,6 +14,7 @@ import {
   MessagesSquare,
   Newspaper,
   Aperture,
+  UtensilsCrossed,
   type LucideIcon,
 } from "lucide-react";
 
@@ -33,6 +34,7 @@ const MAP: Record<string, LucideIcon> = {
   MessagesSquare,
   Newspaper,
   Aperture,
+  UtensilsCrossed,
 };
 
 /** Renderiza un ícono de lucide por su nombre (usado por la navegación). */

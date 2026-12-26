@@ -33,6 +33,12 @@ export const navSections: NavSection[] = [
     },
     items: [
       {
+        href: "/#pos",
+        icon: "UtensilsCrossed",
+        label: { es: "Audax POS", en: "Audax POS" },
+        desc: { es: "Punto de venta para restaurantes", en: "POS for restaurants & hotels" },
+      },
+      {
         href: "/servicios/detalle/business-website",
         icon: "Globe",
         label: { es: "Desarrollo web", en: "Web development" },
